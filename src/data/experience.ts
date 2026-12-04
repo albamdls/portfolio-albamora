@@ -9,17 +9,35 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
     {
-        title: "Software Developer Intern",
-        company: "Siemens Mobility S.L.U.",
-        startDate: "Sep 2025",
+        title: "QA Automation Engineer",
+        company: "Duagon Iberia",
+        startDate: "Oct 2026",
         endDate: "Present",
         description: [
-            "Software development within the Siemens EDA engineering environment.",
-            "Contributing to the development and maintenance of internal applications.",
-            "Collaborating with technical teams following modern software engineering practices and methodologies.",
-            "Working in an international corporate environment."
+            "Test automation and quality assurance, working with Python and JIRA.",
         ],
-        skills: ["Software Development", "Teamwork", "Software Engineering Practices", "English"]
+        skills: ["Python", "JIRA", "Test Automation", "QA"]
+    },
+    {
+        title: "AI & Test Automation Engineer (Intern)",
+        company: "Duagon Iberia",
+        startDate: "Jun 2026",
+        endDate: "Sep 2026",
+        description: [
+            "Internship focused on AI and test automation.",
+        ],
+        skills: ["Python", "JIRA", "Test Automation", "AI"]
+    },
+    {
+        title: "Software Developer (Intern)",
+        company: "Siemens",
+        startDate: "Sep 2025",
+        endDate: "Jun 2026",
+        description: [
+            "Designed, developed and maintained backend APIs using Python and Flask, supporting internal tools and automation workflows used across the team.",
+            "Worked in an international corporate environment following modern software engineering practices."
+        ],
+        skills: ["Python", "Flask", "Streamlit", "Kubernetes", "Software Development"]
     },
     {
         title: "Software Developer Intern",

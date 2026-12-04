@@ -13,23 +13,6 @@ export type Certification = {
 
 export const certifications: Certification[] = [
     {
-        title: "AWS Certified Data Engineer – Associate",
-        code: "DEA-C01",
-        issuer: "Amazon Web Services",
-        status: "in_progress",
-        badgeSrc: "/badges/aws-dea-c01.webp",
-        badgeAlt: "AWS Data Engineer Associate badge",
-        skills: [
-            "Data pipelines",
-            "Glue",
-            "Redshift",
-            "S3 Data Lakes",
-            "ETL processes",
-            "Data governance",
-            "Event-driven architectures",
-        ],
-    },
-    {
         title: "AWS Certified Cloud Practitioner",
         code: "CLF-C02",
         issuer: "Amazon Web Services",
