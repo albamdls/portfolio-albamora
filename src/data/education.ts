@@ -14,7 +14,7 @@ export const education: EducationItem[] = [
         startDate: "Sep 2025",
         endDate: "May 2026",
         description: [
-            "Currently enrolled in the BigData+ program, a specialization training delivered under the German dual education system.",
+            "Completed the BigData+ program, a specialization training delivered under the German dual education system.",
             "Focused on data analysis, process optimization, and information processing.",
             "Training oriented toward practical application in real business environments."
         ],
